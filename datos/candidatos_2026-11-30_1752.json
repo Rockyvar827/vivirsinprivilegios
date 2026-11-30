@@ -1,0 +1,249 @@
+[
+  {
+    "estado": "NUEVO",
+    "puntuacion": 9.5,
+    "etiquetas": [
+      "FOCO: PERSONAS NEGRAS"
+    ],
+    "avisos": [],
+    "entradas": [
+      {
+        "fuente": "EFE Verifica",
+        "verificador": true,
+        "titulo": "Nada prueba que barcos nodriza desplacen los cayucos a El Hierro",
+        "resumen": "¿Qué verificamos? Mensajes cuestionan la capacidad de los cayucos de transportar cientos de migrantes hasta El Hierro desde Senegal, Guinea y Gambia y sugieren que tuvieron el apoyo de barcos nodriza. Conclusión: Falso. La entrada Nada prueba que barcos nodriza desplacen los cayucos a El Hierro se publicó primero en EFE Verifica .",
+        "enlace": "https://verifica.efe.com/nada-prueba-cayucos-el-hierro-asistidos-barcos-nodriza/",
+        "fecha": "2026-11-30T14:58:13"
+      }
+    ]
+  },
+  {
+    "estado": "NUEVO",
+    "puntuacion": 3.5,
+    "etiquetas": [
+      "FOCO: PERSONAS NEGRAS"
+    ],
+    "avisos": [],
+    "entradas": [
+      {
+        "fuente": "Google Noticias: latinoamericanos",
+        "verificador": false,
+        "titulo": "“Racismo de VOX va más hacia migrantes marroquíes y africanos que contra los latinos”: analista - Caracol Radio",
+        "resumen": "“Racismo de VOX va más hacia migrantes marroquíes y africanos que contra los latinos”: analista &nbsp;&nbsp; Caracol Radio",
+        "enlace": "https://news.google.com/rss/articles/CBMixgFBVV95cUxOUGJHaF9uLVZKWmZsM1BXT25SaWRqUWt2MVZsblhUdUp2RHBtejFTQW5qVW1wZGVCQjg2NC0zTzZJSXBQTWpmbzFvUWR3MEdYekJ1SzBXeEc3LWozTnFaemgxNkd1ZEg5NGxBTDU1WTU1NnJfY3FKU3ZmZzdoZEI2MkhXMGFyZUF2MkFqUUc1T1NJSnlUR0hBMkVqeWR0RWtoOUhVTUJEZmZpNUlFdktsVGEtVWdsdkxGdmtHZjhDUm5wdUZwdHfSAdoBQVVfeXFMT2FFRUNCQ0hRV3FuVVZoM1hpaXBROHV2V0tXN0h0ck05Mzk5cm50VmNuc2JyZ29ELW1DM3RUWk9IV0cwOE5yVkYwckF1NUhvTW1qOEZxcFRwb2tJRXhVM3F5NlZGTzlNMEZaelFoRHo5WlZncjlGRXYwUS1TT3BjVmVEU2pYbHdReFIxMmVvekhPSTJ6cjM5elg5Rk1jQ184eVlkaHVoMVVnNUcxV280UWtDV01faExiM2ZJdWNtNmRiUTFlNmU3ZlNjQjhlSVRLQ21saXptc2lLUHc?oc=5",
+        "fecha": "2026-11-30T13:21:17"
+      }
+    ]
+  },
+  {
+    "estado": "YA VISTO + NOVEDADES",
+    "puntuacion": 7.0,
+    "etiquetas": [
+      "LATINOAMERICANOS (incluye afrolatinos)"
+    ],
+    "avisos": [
+      "POLITICA",
+      "ELECTORAL"
+    ],
+    "entradas": [
+      {
+        "fuente": "Google Noticias: ley de nietos",
+        "verificador": false,
+        "titulo": "Los nacionalizados por la 'ley de nietos' podrán entregar su voto, pero sus sobres quedarán apartados - PressDigital",
+        "resumen": "Los nacionalizados por la 'ley de nietos' podrán entregar su voto, pero sus sobres quedarán apartados &nbsp;&nbsp; PressDigital",
+        "enlace": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxOd3JmcTR3cllkeEdwSjFHYkRtWjNhc3VsdENRTDB1UXNrMF9oNXI3SjBxMEI2ZHo2cTFSM212NWlPRFoxejkwRGFZdWlyTnMybEotVXBmMG5rYXVtekJBTzJOa2t5SmNqTDdscURHTm9NNno2UkJIMGxWYkJEU3ZmTUk4Vl9rTjRDWk00Q0IxbGFnRlJGenhMVVJWSE82SThvMy04N1Yyd2FqVUpsazJjTGk5LTYzcE5wdTlnTDlHbUNvNm9JX0NCMEw3ZkFBbmJiXzE2dzBLcnVQdw?oc=5",
+        "fecha": "2026-11-28T08:14:00"
+      },
+      {
+        "fuente": "Google Noticias: ley de nietos",
+        "verificador": false,
+        "titulo": "Elecciones 29N | Los nacionalizados por la 'ley de nietos' podrán entregar sus votos, pero no se abrirán y quedarán apartados - 20 Minutos",
+        "resumen": "Elecciones 29N | Los nacionalizados por la 'ley de nietos' podrán entregar sus votos, pero no se abrirán y quedarán apartados &nbsp;&nbsp; 20 Minutos",
+        "enlace": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxOTzlqbWt2dUl1cm1teHEzRHdqem83XzZxMXRIeXpyeGpBZTV5ZHUwX1dnQ0FNVTltUVZwd2ZHWkN6cG9IRFp3QTVLOUFSNWYzalg1clFJSi1PMFlOSjJ1eWoxdHVrSDJqV3NCanlaNzd2cWlOYmlFZlhYaXg5eWN0d3pPaE11dEJ5SlZmbVRQUEg3NWJLb0RIcG5iS25SeGlBM3h3UzdvSDRabl82SURjREFxb3VMZkxIcnJaU0p6U0JzRVJPWkJJYmRuQk1sR2x6bnNrLUJ3RFlLeFA4Z3Y3aE9hemM2bXJhc3JPQkYtLUx1Njg?oc=5",
+        "fecha": "2026-11-28T17:51:13"
+      },
+      {
+        "fuente": "Google Noticias: ley de nietos",
+        "verificador": false,
+        "titulo": "Ley de nietos y el 29N: quién no puede votar, por qué lo ha suspendido el Supremo y qué pasa con esos votos - El Constitucional",
+        "resumen": "Ley de nietos y el 29N: quién no puede votar, por qué lo ha suspendido el Supremo y qué pasa con esos votos &nbsp;&nbsp; El Constitucional",
+        "enlace": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxOdTlTaF9RdDU2amdxVmFObkFYSXFvT3V2VXB4QWJMeEQ4WDlGcmZlLXRmamVxT2ZXX001TnVjWEFMdnBrNU8wSEIxekI2d0dvdGlMbmQxc3JTTlRnM3BqRXd4WVZWdExMbzAzZzZZTndqdm01bUFnbzdOR05NRkJnRVI1Z0NpeVZrTmZXSVoxSGNrRUE0dEdyQVVaTm9FaFVxMEt0THh3QmF2dlQ2blRlSkNSNUMzWXNIRmRVS1ZmWmE3Ynd6azJyeERrclY1VWVwVVVyejZNc3NVb2pTU0E?oc=5",
+        "fecha": "2026-11-29T15:03:00"
+      },
+      {
+        "fuente": "Google Noticias: ley de nietos",
+        "verificador": false,
+        "titulo": "Los nacionalizados por la 'ley de nietos' podrán entregar sus votos, pero quedarán apartados - ABC",
+        "resumen": "Los nacionalizados por la 'ley de nietos' podrán entregar sus votos, pero quedarán apartados &nbsp;&nbsp; ABC",
+        "enlace": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNSFVuSlZyS3NPOXhKcGl5X1BfVkZjeC1HRXNrMFczUjkwSjJfNU8yOFQ2M0RZUEFTN1ZqT3hSaGlQTXNDVGtYdEFfQW02NC01ekVMVW5GQTFOR2hGSWhlYXBHS2VmUkl4dWZ1YjlzSFk0VHV4MVExbnJGNGRXdjc0QkRvNmZielRqVWxCTzBDVi1ueUw2b2o4M0tRS3JLTi1jQW5ldFMyS0zSAa4BQVVfeXFMUFFiZE9OTkVUQzJWWkRMRDd0enZjVXdIc2VmcXVyMVlaQXFFbnBhajZvczR1MmJzVzRjbjY0VkdwU2pjelFfYTBIajItTnFQV0FOakhraUR1V3E3T3lCV0J6Njd0VkxFU2ZLWU1TSTQxdTdPQ19JNUl6UGhVQXZIVC1seU1jV2hvelg3M25DNFMwTlNZRDlCTUZMa2xFVWhjYjVxbGx0ZDEwUDVlUlln?oc=5",
+        "fecha": "2026-11-28T11:06:41"
+      },
+      {
+        "fuente": "Google Noticias: ley de nietos",
+        "verificador": false,
+        "titulo": "Qué pasará con los votos de los nacionalizados por la ‘ley de nietos’ que los consulados guardan en cajas de cartón: podrían contar en el escrutinio tras el 29-N - Infobae",
+        "resumen": "Qué pasará con los votos de los nacionalizados por la ‘ley de nietos’ que los consulados guardan en cajas de cartón: podrían contar en el escrutinio tras el 29-N &nbsp;&nbsp; Infobae",
+        "enlace": "https://news.google.com/rss/articles/CBMiqAJBVV95cUxQdW8tOUlQTEhjVnhjUnJZVExUbGVmVlBIVVVUZDRMSkFLRGNQVEY1RmpJVGlBOVY5cFVPM29oSWlia0otaFAzaDA4Sm1ZaEdNYzBOeEIzdHJ5TlhKdzZjbzI2LVFVSzdWNlRfX2F0YWpQNllIcWt0N1FjdVc1R0FkdWtCRXFoNW1XQ3J6Qjh5Qk54dG0zQWk5WWRKaWJFbHBBNjVHcERVY0lKdlR1d1d3N1Z2YWxyckwzUXhIMGExd2lLR0FndGw1amdXd2Zmd2R5dHFVVkttMjF1dDhwVndZVGNxZ0YyRUF5bDhsMlhLQnJDLS10Z3h4c2NFZ3R1aDRLTURDUFpycGZDS1pUNl9TSjdQNkFRZ1hQeVFMVE9henVocW83V1VPYdIBwwJBVV95cUxOSFFQREFiSkJmZEp5SUZPSWVGald1RHh0YnVmVWRnVUJRS1UteXVFZEMtQmxsalJ3blZ6dGJLTEVSdXVybzF5eWsxckhHUTN2ZEdIQ21iQ0NncVVUTVpXaEUxS0FEQk84VW1nVFJacUM0THotQ1lQX1MtOVVzYm5YWGxlbXN1REpXcjJvVWZ1YTkxUE9sWGxlTGNxVUxxVFpBeTVpSDJwT1ZpNWRvSC0waGRITk9hT3puV3lvVlYxdlAzRDBNRHMyUVp0UXY1M0VpSm1qWTNQZWtGNjNTNE1PWENBTnU1M09BYUNRWTd1Z2tmTGFNY3lfSWJrTzE5OUxPMlZ1RlUyTG1wY0R0Ul9tS1RKLUI3OEk3b29SXzB2REtvaVFmSHZUaHp3Rkg0bHJvQllkdzdYYUV4U1pUTmM4MEd5cw?oc=5",
+        "fecha": "2026-11-28T11:11:00"
+      },
+      {
+        "fuente": "Google Noticias: ley de nietos",
+        "verificador": false,
+        "titulo": "Las mesas electorales no abrirán los votos de los 11.283 nacionalizados por la \"ley de nietos\" - La Razón",
+        "resumen": "Las mesas electorales no abrirán los votos de los 11.283 nacionalizados por la \"ley de nietos\" &nbsp;&nbsp; La Razón",
+        "enlace": "https://news.google.com/rss/articles/CBMiywFBVV95cUxOMGRuRU91QlhUX0w2aXRRYjBFTlhfYTRSaDRiYjVHeWxXSVpITEtrVDlaY0RtNEZSOGNFSy1aRnVRSzc2OEdtNWhjUV81R2JEUTZTYmFPS1Njc3BNckViOHpmMHV3anpwemxDV2Z5MzZUSGUydUFOeTZTei1EdnMzNWgxTGpNeFNvNnYwbXJQOXNWSkdaUDItbDhNRjlnRFpBemdDVWJOdmNVd3k5d2VrNzkzUElLTm5sSzBUWHVOU054MGZiNVpIRHBMONIB3wFBVV95cUxNZE1qcmRZOS1vb29JX0YxWTBsbE9BZVYxU2RucTFqcFlkM053OTlwZV9HaGU5VkhmcHh3MV9EX0gyZEluMkk0M3h2clF5WENtd2lqbWUtVzBHaEZLeEF1TWJuNXJmQUlnaXR2TnVmejRnRjJWS1M1UFJYMm9EUERzeXlLTWN3NGFKZHluRGlzb2tsci1oTTVXcmZaY1ROZW1uRU45NGs0NHNLVlFnc2hKRmdkTlN1VVhyRG9ockRucWtGYkhlX2k2b195Y2NxaTUtY3RrZXJRMS1xcUp2ZE5j?oc=5",
+        "fecha": "2026-11-29T09:10:11"
+      },
+      {
+        "fuente": "Google Noticias: ley de nietos",
+        "verificador": false,
+        "titulo": "Nacionalizados por la ley de nietos podrán entregar votos, pero no se abrirán ni contarán - Diario en Positivo",
+        "resumen": "Nacionalizados por la ley de nietos podrán entregar votos, pero no se abrirán ni contarán &nbsp;&nbsp; Diario en Positivo",
+        "enlace": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxPaWpxc0xoMVJPMk13QjIxTkpkTDNpNWJtMHRJdm9NZVk5Rl9QRjFVb1duUEhzTEM5R3JaeFRscXBaRzZHaEtvM3Y2ZTN6SWw2QzNBZkRTU3ltcEczZ1NLT3ZQOTlCYTFNSWRwR0R2SmdLbmRQOTdKRlZReGtVSFc0alg1TUdON0xHT2NILWk0STZXVlljRGRLaDhsb0tIQ3dqMC1YZmpZay1jQmRsOUdVVHlabS0zek95dWpkZ0VWblNrSlI0MG5mT3g0a09tNHdpNU9HVEFMZFFBNmg0Z3NMZGNqV0rSAeoBQVVfeXFMT1lsdk9PXzhrUmVqOFlOeFZwT2p6QjRseV9WbVFDOWNxdDkwbHJ4dGxzU3kxRHlvVlRFbU5iZllCRWpLRnZPRnlhSGYtdHA3V2lPdzdzV0ItZS1PLWR4YzZGRmVUWFdkakU4NlJNeWdST01QQzVrbWZIdm5vWU9WZWJvQm1XVDliZENlYnFzTUhZNXJ4UmlOd1lXZ0Rzb3ZXcF9SQTdnRk81Yk9PWG1BVlNmQVBiMHlQR1dOOWRmdTdjX2liQy1vVTNCUldMQ056VFZVSU1ETnc5VEpXd192WXc5LTFETjFOcVNn?oc=5",
+        "fecha": "2026-11-28T13:09:22"
+      },
+      {
+        "fuente": "Google Noticias: ley de nietos",
+        "verificador": false,
+        "titulo": "Las papeletas de los afectados por la suspensión del voto de la \"ley de nietos\" quedarán apartadas y sin abrir - La Región",
+        "resumen": "Las papeletas de los afectados por la suspensión del voto de la \"ley de nietos\" quedarán apartadas y sin abrir &nbsp;&nbsp; La Región",
+        "enlace": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOYU5YR3U5UnU1dEJad215Vm1wWTdLWWVGejFvNDR4TGNERmNGcHJ4dmh0dEZFZHNVUU9oYkw2d09sZ0NLMF9FSWJMZ2FhUXJsYnJBdXhSQXRSSW5XZnA5S3Z6LWNtTk5seHZma0lXZGI4T05qM2JWQnFmcEV5MTlNYXMtUVYwWTl1czZlOG1vSnNWMEdNcWJzbS1rY3FqSEY1N2FXWQ?oc=5",
+        "fecha": "2026-11-29T23:10:00"
+      },
+      {
+        "fuente": "Google Noticias: ley de nietos",
+        "verificador": false,
+        "titulo": "Una nieta de exiliado obtuvo la nacionalidad en 2025 y quiere votar el 29-N: qué dice la ley de nietos y qué decidió el Supremo - Vozpopuli",
+        "resumen": "Una nieta de exiliado obtuvo la nacionalidad en 2025 y quiere votar el 29-N: qué dice la ley de nietos y qué decidió el Supremo &nbsp;&nbsp; Vozpopuli",
+        "enlace": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxNNVk0UU5OSTcxanZ5OXZXYUZYWEdxUjFfUktJMHNCZTBXR183WnAtc2llM1AzckpXRkZLdklLUldGNmJkeExvODdaS1NCMm16emtrOFVkV2xVV2NrUEIzYWJnZ1Y3MU1LcXdHemhrMUtPQzZ0SXptNmtEYzRkYXNULVNDTGxZaExubDJvVnFhWVR5YVFKZ191Qk44WUppbTNXUnZIeDU1WXJLMFM2UUF1RjVzSHJxUG1yZzhYTldoUEhGdGx1Nm93LTdSNFUydVBiZUNEcGpNam5XU2QtM0ZsQTY3QXBLbng0ZHg0MGlnb1hicFNCWDJz0gH8AUFVX3lxTE5sTlZubTFfdHdkZ19HdUNQTE11VUJERDUzT1c1d3cwclFZZWwzWDBvS3dUOHJ1YTV6WFFFcEx0TVEyeWZ6UlliV050UUk5bTVUa0ExS01lVHFiUkM5NFVEc0V6R1JlSWE2WTFKazU2WUpVaWpRUGVMT2t0SjMxVU9GOWZZMnhZdFBrMklacGFUd0VrekRjam5wUmJGMGlMRHNZQ0tkaHB0dFM3c1VQOGdjenpYNUw5QmxzdWFwUEd3Q3FKelM4dXZyU2ZqazY3YkhkOHhNRzdQQ1dwTUhLUE9mbTVfZko5UklJUEVMN2RSNkQxSWpEOWVhNElOUw?oc=5",
+        "fecha": "2026-11-28T03:45:00"
+      },
+      {
+        "fuente": "Google Noticias: ley de nietos",
+        "verificador": false,
+        "titulo": "Ocho vecinos de Calatayud nacionalizados por la ‘ley de nietos’ no podrán votar este domingo tras la resolución del Supremo - dukvi tv",
+        "resumen": "Ocho vecinos de Calatayud nacionalizados por la ‘ley de nietos’ no podrán votar este domingo tras la resolución del Supremo &nbsp;&nbsp; dukvi tv",
+        "enlace": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxPVk02SkU2YS1pQ1hPZjBsX212eUtPaWlid21YejZOd1pIcUFrd19URUFwQkx0aUdPa21DM3hnY3c2VW95ZVVlVUxDeGxfano2TmVCb2Q2QlM0OTlFTVc0YVV5MnZjQXhPUnU0Yk1vZTM0TURTSkFoelVOZlhHMjN5SFl5Q0stYnA2V2JVUGtsLTBVUFNjcDR4aDh6RVZYV3pZZFpPV2VlNHM3X05SYV84TjFpTVV2dWFaSnpyQ2xOT1pFcHBTdnN3RVVsOHdfOEc0TWNnNlV5Y0FFTF80ZlBGaUp2S3dWeU5t?oc=5",
+        "fecha": "2026-11-28T16:36:08"
+      },
+      {
+        "fuente": "Google Noticias: ley de nietos",
+        "verificador": false,
+        "titulo": "La suspensión del voto por la ley de nietos llega al valle del Jalón: ocho afectados solo en Calatayud - El Alto Jalón",
+        "resumen": "La suspensión del voto por la ley de nietos llega al valle del Jalón: ocho afectados solo en Calatayud &nbsp;&nbsp; El Alto Jalón",
+        "enlace": "https://news.google.com/rss/articles/CBMiygFBVV95cUxOUnJPSm0ySE1WaUIyNDNFcWdzN0Z5dVd0LVhvODVPQURKWFZvRy1sa3hVdThjZUhLUWZXalFLTG5YTDFvR0ZHMTJ5d1EydllxQmFIblpDZC1qVFVFWDFjM0h3XzkzOXlzdUJrWGdZUHc3cHdFTG9wN0pIUGZzWWwzcUNUck9qX1dvUnBlYjJLX0pjQzg3QjdtZFVUdnd0QU05clBNZDZHMS15TlJwc0lpZmtqNTF0NnVnSnJZSkRFRlBfVnZFcWNtR01n?oc=5",
+        "fecha": "2026-11-28T08:14:36"
+      },
+      {
+        "fuente": "Google Noticias: ley de nietos",
+        "verificador": false,
+        "titulo": "Nacionalizados por la 'ley de nietos' entregarán votos que no serán abiertos ni contados - Córdoba Buenas Noticias",
+        "resumen": "Nacionalizados por la 'ley de nietos' entregarán votos que no serán abiertos ni contados &nbsp;&nbsp; Córdoba Buenas Noticias",
+        "enlace": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxNenI5Nk1iSllYMmxmbjNPTzhNdUFJd016eDYzSTY2cEY3T0ZqLXhJVVN4S2VuRUtrZ3d1eVZIZGtjQnE4alNXOWY0Yjg1MUVpRjY2LU55dnpNcVdZTllONU50STNTZzJpQXRleHh1YzBkNmFMYjNyWDQtNkxOdERHbmxCbENKZG81TlpFaFJQbW56Q1BSRmZkTWFLSTl3WWM0S1dseU01aWlDaGQ0N2dRZ2FOcjRVdGt6blhndDZGclNCVXdMcnp6RGNCZ3lBVEVhWmNnNmtYeC0zejg0b1HSAeMBQVVfeXFMT0pYR0lzcFdoTnVFbXY5UzFhWFEyWnBaZUdQWVlwMFlTU3F0elUzcTVZV3FuMHJjaHozc2ttb0Q5UDI3dC1TempzR3RiM1VKc004NGZla1NIM0g2X3RMOGpFZHlCY01FR01QR19mTU9CZ05fSkdKd0F3NFRKcU9td2tEZXpsTm9BcWJ1UVZPVXZCVDdCVlI4di1zRG1GTVFxMzlYQmF6UmM2cHd1ZEJRbTQ2d2x6UFkxQ29MNUJCQmQ1OGYtcFpCMnF1VWF0eWJsNGcwWnA1cHBwekEydU1wZURaX00?oc=5",
+        "fecha": "2026-11-28T17:05:52"
+      },
+      {
+        "fuente": "Google Noticias: ley de nietos",
+        "verificador": false,
+        "titulo": "César Mogo, senador del PSOE, declara “inconstitucional” la decisión del Supremo sobre la Ley de Nietos y abre la puerta a pactar con Junts - El Cronista",
+        "resumen": "César Mogo, senador del PSOE, declara “inconstitucional” la decisión del Supremo sobre la Ley de Nietos y abre la puerta a pactar con Junts &nbsp;&nbsp; El Cronista",
+        "enlace": "https://news.google.com/rss/articles/CBMijAJBVV95cUxPUkJZZi1BdGdNQVo5RWpkOEtMc1dBa3ZIUmNwenNGWE9TWlR1Q1Z0Y2VoOWZvekQtODhZTTZBTEp6VEs0Q2VHM2xwLU9JdGRpR09ZaVZINl9ZQ1VJRTdmQk9hcGlVOVJzOE1pN0d6R3BOUzM1M1A5TTlUaEhDeVotbWdaYjlOTG9GVVBoYjhaVEIyeHlSWDc1YUhMYUt3RXNZM0hTNmtidHdVNllYX3pfaGRvVDk3T0p4ZG5SZW5ldVJrZ0thX0d5MUtQc2s1RTdCeF9PQ3lzdTRmMnhWS2tpTEdfTlJEOHBZaTBiWUxzdENjYVNENnREMmVPU0VYOHJuMnFBUHZkLW1VYm9n0gGnAkFVX3lxTE9rcGxZaEZjS1MzX0pTak0zUlF1VVZaQ2NWNE8wVlF3Wlg2RDl0T2hYVVNTM0tieTdwdzBXR1ZHNXhXMTEta1UtU09wZFBFc01KZkZmejZXdGV1UFF2T0hiblkwLWprUVoyOXdjakdVRGtSNFhYTUF4NHhDX2RWSkkzQ2FDcmJ2bnMyaUgzSjUtUnVqV2E5ZmJhbC1FVnVBbGFpZy14SXdtTnRIalROSFZkQk16aG5mOWlyTVNXNzNvSmViTVEzSFEzOGxWeEpvX2VkaEFtQ1FiNi0yRExpYUY4dVc0dk9CMlhwNEh4b19vcFFwRzFOdTJrYTZVX3Jkb0p0czI1TEdERDNIY2RBREhzMGNxVGJrRUVIVFNoc1lvOXd3VlhEckE?oc=5",
+        "fecha": "2026-11-27T19:06:16"
+      },
+      {
+        "fuente": "Google Noticias: ley de nietos",
+        "verificador": false,
+        "titulo": "Los nacionalizados por la 'ley de nietos' podrán entregar sus votos, pero quedarán apartados - Infobae",
+        "resumen": "Los nacionalizados por la 'ley de nietos' podrán entregar sus votos, pero quedarán apartados &nbsp;&nbsp; Infobae",
+        "enlace": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxPMk4zVlQyOVl4NnI3Slc4SExZR0lvMGZCRnJ4UUIwSzlFZU9DZzljaXM0TXlHaGY2UVZkb0hlSW84LXRTSWZudFJaLUE2OFZsMWZqUElGQWtLMXBpZVEtNEFKaXhsdGNmLXRtUXZtZWdfN2xnc09COURfYm4tXzQ5dWRGbVhKRXQ4TURRSV9CZU0tS1Zvc3FIdFdYSTI4RlZSOXk3QTE2RmVIQVFMVnJOcFVwLTFQSE9IcWFMd3ZUQXZXODdPT0xWZ212dHlUU0ItY0E?oc=5",
+        "fecha": "2026-11-28T11:09:20"
+      }
+    ]
+  },
+  {
+    "estado": "NUEVO",
+    "puntuacion": 2.0,
+    "etiquetas": [
+      "LATINOAMERICANOS (incluye afrolatinos)",
+      "ESTEREOTIPO"
+    ],
+    "avisos": [
+      "POLITICA"
+    ],
+    "entradas": [
+      {
+        "fuente": "Google Noticias: ley de nietos",
+        "verificador": false,
+        "titulo": "Qué sabemos sobre las ayudas de hasta 7.600 euros a \"nietos en el exilio\" o \"inmigrantes\" - Maldita.es",
+        "resumen": "Qué sabemos sobre las ayudas de hasta 7.600 euros a \"nietos en el exilio\" o \"inmigrantes\" &nbsp;&nbsp; Maldita.es",
+        "enlace": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNNFFya3ZKV3lWbk00b2hJYXRqTDRWaWVlNVRJZDZhR2Z3WVZaS1F2d2dfYkxVN0dra01CZEhNWl9aUlNnSXNvdllrdnZ4czA5cEdxM0dXV2UwLThVUGxuSllSWkVYTXlMaEZka3JtT19ibzdSUkJBa2JTT1I3NE10S1RhUGVuWV9tVFNodTJlT29pQk5nal9RM0FEdnVRTFJhblNoQ21naExLeGt3ZjBtMzJQbWV0ZzR1OU00a21mSVFHVXN5MXkyZw?oc=5",
+        "fecha": "2026-11-30T08:06:05"
+      },
+      {
+        "fuente": "Google Noticias: ley de nietos",
+        "verificador": false,
+        "titulo": "Ley de Nietos | La ayuda de hasta 7600 euros para mudarse a España que dejó el Gobierno de Sánchez: cuándo se podrá solicitar - El Cronista",
+        "resumen": "Ley de Nietos | La ayuda de hasta 7600 euros para mudarse a España que dejó el Gobierno de Sánchez: cuándo se podrá solicitar &nbsp;&nbsp; El Cronista",
+        "enlace": "https://news.google.com/rss/articles/CBMi_gFBVV95cUxONDZORXhBQmpJT3FhQnhZM3lDalozRmlibW83cGM3X0llX1hCMmtWMllTT0JfNkxNcUUxUU9RZERwVnRCTWZjVjZMV1JteEJPeC03WlotVnVCSjBfZ2kwemZXV1kydWFlU0ZXVnhYZHczemlVVUk4V1Y0Q0ZFOWlBT0FNRFU5ZXpvVmpLSlp0bzlScmY5b2l2TGFONGJwbDZocFR3Rk82SE1Vem51ZFVSdjR0cDZNMHFmdlI3ZDBXY09wQkZobFd0bTBvYUVlUXFVNWN5d2toZlN1UHVrSFo5bnlCb2hYWmtYMk1YZG5mWnRvRDBQSkd2YS0yUWJKd9IBmAJBVV95cUxOMThSNTRwcGdhcFBzWHNTWGNjVVhJMkJkTnVHX1NGeG03aDZjdlFHQlhHQkhEOTdvMFM4dzlQMk9BOHVFd0k1ejEtUHBFQnliS1gzbEVlaVFsM3YxLW1WTVJJN3F6T2JERFpfT0pkQWdUZTIzaUJSUjQtZHlyekZQaUtrQ3BPc0tvekZ6NnRIYXNORjVLaFhiUklyazBoSVF4VjRLMjlLNzNteWpNMU5MUG9ET1FZVzAySElwbHRQZnNHQXhJaF9lZkJQUEhNdzl2N2tvejJXWUlVeUdIc1hZNWZsOFFqbnJIVFNwVTI1OGcxZy1aM1dXdWFMMFdSZTdSZzZXS1hKVDJSVHhWbDFTQkR0R0ZIMldf?oc=5",
+        "fecha": "2026-11-30T13:29:33"
+      }
+    ]
+  },
+  {
+    "estado": "NUEVO",
+    "puntuacion": 1.0,
+    "etiquetas": [
+      "LATINOAMERICANOS (incluye afrolatinos)"
+    ],
+    "avisos": [
+      "POLITICA"
+    ],
+    "entradas": [
+      {
+        "fuente": "Google Noticias: ley de nietos",
+        "verificador": false,
+        "titulo": "¿Qué puede cambiar para los cubanos con la victoria de Feijóo?: Ley de Nietos, nacionalidad española y... - CiberCuba",
+        "resumen": "¿Qué puede cambiar para los cubanos con la victoria de Feijóo?: Ley de Nietos, nacionalidad española y... &nbsp;&nbsp; CiberCuba",
+        "enlace": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNWndlWUNWZTdFamdTWHMwX01lVDhRUXVtZTRkV0NuUXNLWEx5ZExmOFBySDg5dGlmX1lNd0w1ZVNMQ1haRHVGU1NhVDlyaFo3RjJ1ZXEwZml4OTNDN0VFNXRMZHhlcjdiSnZfMll6OXMwd0RjaGlvS3RlajYxSHk2aFQ0MFZGblRyblM4REc0cVBwRHBiZE15TUxaaWVFZ21IX3ZvRGlhcm5XR0FQckE1UFNiZkdYai04anAzY2hzc9IBvwFBVV95cUxNWndlWUNWZTdFamdTWHMwX01lVDhRUXVtZTRkV0NuUXNLWEx5ZExmOFBySDg5dGlmX1lNd0w1ZVNMQ1haRHVGU1NhVDlyaFo3RjJ1ZXEwZml4OTNDN0VFNXRMZHhlcjdiSnZfMll6OXMwd0RjaGlvS3RlajYxSHk2aFQ0MFZGblRyblM4REc0cVBwRHBiZE15TUxaaWVFZ21IX3ZvRGlhcm5XR0FQckE1UFNiZkdYai04anAzY2hzcw?oc=5",
+        "fecha": "2026-11-29T23:27:20"
+      },
+      {
+        "fuente": "Google Noticias: ley de nietos",
+        "verificador": false,
+        "titulo": "¿Pueden PP y Vox retirar la nacionalidad concedida por la Ley de Nietos? Esto dice la ley - CatalunyaPress",
+        "resumen": "¿Pueden PP y Vox retirar la nacionalidad concedida por la Ley de Nietos? Esto dice la ley &nbsp;&nbsp; CatalunyaPress",
+        "enlace": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxORHg4aU1VbjNmaFp2blNDUWh4YjhmY2RsQ2pDY01XY3N6ZkxCT3ExSjJTNl9uemg2RlY1OVJWQ056N19CLWU5RFFxVVFtQl9rT3N2X0pqVTA1RzdHZi1WU2FSVDlaZkNKbU1GaEpCQ2k2T3Y0Y0h5R3RBaV9NeTBwZWhybk1MUmNfTTRNMzRmczAzemdkZkNwUmg3bzJ3NGs1MUFtbXZkZFFGRkVmRXJRV0d6TUtadnRQOXkzYURNLTZlY0VqQWRFLWV0YWxlUzA3Rlo0akZpdw?oc=5",
+        "fecha": "2026-11-30T17:42:00"
+      }
+    ]
+  },
+  {
+    "estado": "YA VISTO + NOVEDADES",
+    "puntuacion": 1.0,
+    "etiquetas": [
+      "LATINOAMERICANOS (incluye afrolatinos)"
+    ],
+    "avisos": [
+      "POLITICA",
+      "ELECTORAL"
+    ],
+    "entradas": [
+      {
+        "fuente": "Google Noticias: ley de nietos",
+        "verificador": false,
+        "titulo": "Los judíos sefardíes pueden votar el 29-N, pero miles de beneficiarios de la ley de nietos no - El Triangle",
+        "resumen": "Los judíos sefardíes pueden votar el 29-N, pero miles de beneficiarios de la ley de nietos no &nbsp;&nbsp; El Triangle",
+        "enlace": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNT0VsLWRubWdtRUFwVXlNZkpXa0ZDT21kVXVRd2FybUUxZU5aRXdiRk16ZDNFUl9PMUNhVmd5QUxocEtMUFhiV0FZQWo2V1p5ZmF5LXIzTmltX1VGcnk4Sy1HZm9LeFRNbVNBaUxHUU44b2U4Skl0eUNlLVBqdWx6Q25QTlA2a1c1YkNqZEYtMnE4NExSY2xZdWN6X2V3bExTNUIxMERXX0hFY0E?oc=5",
+        "fecha": "2026-11-28T05:08:33"
+      },
+      {
+        "fuente": "Google Noticias: ley de nietos",
+        "verificador": false,
+        "titulo": "Un concejal del PP de Marbella denuncia que no pudo votar por la 'ley de nietos' - Málaga Hoy",
+        "resumen": "Un concejal del PP de Marbella denuncia que no pudo votar por la 'ley de nietos' &nbsp;&nbsp; Málaga Hoy",
+        "enlace": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNY2xCU0NkZ3NUVTAwYmR4bXd5Mk9oVHRRRzZURmhqVi1HNHI0NWg4Sm4yMlV0OWc1S3R5OE9lZ3A1NUlCX3NYbVpfWTFvTHloVG16SW9PUEVYYVl4WWpTQkdqcm1RWGVuOHc1eTdTQUUyT2NGek9DMTluakduaERqWjNSa2RFZVZudVFnWNIBkgFBVV95cUxQVGN2SjZTb2s4d1MwTFBQT0hDQUUzSFoyWG14bzNBbHFCMDdzRFZ4N2UtNFhUZldSaXZfY2k0Ym5RUGJKRWMwdEpTckFZcEFMa3ppN050ODNSMGdUUkx6RkxlSXR1Znc0enFDOVRkNDVmUmFtcWFkdndfNTJiUmpKZlZlVDdRX1l6UzRkMXdWeHJBZw?oc=5",
+        "fecha": "2026-11-30T11:53:23"
+      }
+    ]
+  }
+]
