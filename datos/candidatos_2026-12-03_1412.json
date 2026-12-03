@@ -1,0 +1,20 @@
+[
+  {
+    "estado": "NUEVO",
+    "puntuacion": 3.5,
+    "etiquetas": [
+      "FOCO: PERSONAS NEGRAS"
+    ],
+    "avisos": [],
+    "entradas": [
+      {
+        "fuente": "Google Noticias: agresion racista",
+        "verificador": false,
+        "titulo": "Una nigeriana, la primera africana en ser hermana mayor rociera, denuncia un intento de agresión racista - El Debate",
+        "resumen": "Una nigeriana, la primera africana en ser hermana mayor rociera, denuncia un intento de agresión racista &nbsp;&nbsp; El Debate",
+        "enlace": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxQUTMweDhHZG5mNU12Z1B2Q212YWpITUFQaGNXbjVrcWVnOGVIaU1zcGMwUjJkdFQwTVJPSGRhTWdmamYtbDgzZUhCMC1WTVpURVBwSUdVc0J4aFUyZW9ZVmJjeTdwNV90a0poOWROWXFsTGNyS0I1bGtURkc1VHdMQkxxc0F3SmNqc05kRks4R3FsczB0d05lRlVfS3g3NG1UdXY5ZHVJZDZDR2pFT2dnWldNRHNEaTZYVklwNjRfYUVKSnVnS3dPaURZRnQ4Vmh5bmZkUjZSWWh4VnFBdW02bzVTRXFTcFZa0gHuAUFVX3lxTFBjUE9HRHJDU2F0N0gzZGN5MFVzY0pucDM1VDhYYXJtemZrUmtnOEhtRWlkQUMwWlZ3b3NXV3YtbHNDTGNkWkJmVnBzaGE2ZFdQX0ptWUljUjRqc0tsa1BnRnNlcmJMelN6cncxNi1hV0R2dk82WEY5SDNnUzJoZVlBR3RhSmpjWU5Td0daUUk5M3FhaHljbVVweGN1Umd1cHZzMWthQ1NwMVRNQ0dNSlpzRFBreVB4cExub3FQNDY1M3hTWmpFVlZQNG1jN2xRLU5acnlaSE4wdEZQaERPdy0xdTN3Y09TUFh1YWNSZmc?oc=5",
+        "fecha": "2026-12-02T10:27:59"
+      }
+    ]
+  }
+]
