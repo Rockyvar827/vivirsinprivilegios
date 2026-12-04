@@ -1,0 +1,60 @@
+[
+  {
+    "estado": "NUEVO",
+    "puntuacion": 10.5,
+    "etiquetas": [
+      "FOCO: PERSONAS NEGRAS",
+      "ESTEREOTIPO"
+    ],
+    "avisos": [],
+    "entradas": [
+      {
+        "fuente": "EFE Verifica",
+        "verificador": true,
+        "titulo": "Estas imágenes ni muestran a civiles ayudando a detener inmigrantes ni fueron grabadas después del 29N",
+        "resumen": "¿Qué verificamos? Un vídeo muestra como ciudadanos españoles ayudan a la policía local a detener inmigrantes africanos. Conclusión. Es falso La entrada Estas imágenes ni muestran a civiles ayudando a detener inmigrantes ni fueron grabadas después del 29N se publicó primero en EFE Verifica .",
+        "enlace": "https://verifica.efe.com/civiles-ayudan-policia-inmigrantes-africanos-falso/",
+        "fecha": "2026-12-04T16:00:04"
+      }
+    ]
+  },
+  {
+    "estado": "NUEVO",
+    "puntuacion": 1.5,
+    "etiquetas": [
+      "LATINOAMERICANOS (incluye afrolatinos)"
+    ],
+    "avisos": [],
+    "entradas": [
+      {
+        "fuente": "Google Noticias: ley de nietos",
+        "verificador": false,
+        "titulo": "Ley de Nietos: Qué Pasará con los Expedientes de Cubanos que Todavía Esperan Respuesta - D-CUBA.COM",
+        "resumen": "Ley de Nietos: Qué Pasará con los Expedientes de Cubanos que Todavía Esperan Respuesta &nbsp;&nbsp; D-CUBA.COM",
+        "enlace": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1ZSGUxUjhYa2lqdjNfaUpWdUlnY0oxS0E0ZV84SkkwVHRqazJPekRfdjEyYXlObmhleWIxbkk3dlFCV3BnVC1iLVFzUUlNM0VJb3c4Z3VaRVNmbVFYMWNleVJlZWtKNG5kQVZxREJrSFNYaGp4Q0NsWXNtcjBSTW8?oc=5",
+        "fecha": "2026-12-01T20:39:00"
+      }
+    ]
+  },
+  {
+    "estado": "NUEVO",
+    "puntuacion": 6.5,
+    "etiquetas": [
+      "GENERICO: migrantes, sin foco en personas negras",
+      "ESTEREOTIPO DESHUMANIZANTE"
+    ],
+    "avisos": [
+      "ELECTORAL"
+    ],
+    "entradas": [
+      {
+        "fuente": "Maldita.es",
+        "verificador": true,
+        "titulo": "Más de 10 millones de visualizaciones y siete idiomas: así circulan estos vídeos descontextualizados para desinformar sobre supuestas nuevas políticas migratorias tras las elecciones del 29N",
+        "resumen": "&amp; ¿Crees que te ha llegado un bulo? Verifica en nuestro chatbot de WhatsApp +34 644 229 319 Los vídeos de operativos policiales en Ceuta descontextualizados acumulan casi cuatro millones de visualizaciones en siete idiomas Uno de los vídeos que más ha circulado tras las elecciones del 29N es el de un operativo policial en Ceuta en el que, supuestamente, se están llevando a cabo “ deportaciones masivas de migrantes ilegales ” por orden del “ nuevo gobierno de derechas ”. Aunque las imágenes s",
+        "enlace": "https://maldita.es/investigaciones/20261204/videos-descontextualizados-inmigrantes-elecciones/",
+        "fecha": "2026-12-04T13:11:29"
+      }
+    ]
+  }
+]
