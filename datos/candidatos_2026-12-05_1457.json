@@ -1,0 +1,44 @@
+[
+  {
+    "estado": "NUEVO",
+    "puntuacion": 1.5,
+    "etiquetas": [
+      "LATINOAMERICANOS (incluye afrolatinos)",
+      "ESTEREOTIPO"
+    ],
+    "avisos": [
+      "POLITICA"
+    ],
+    "entradas": [
+      {
+        "fuente": "Google Noticias: ley de nietos",
+        "verificador": false,
+        "titulo": "Sánchez aprueba ayudas de hasta 7,600 euros para los nacionalizados por la Ley de Nietos - CiberCuba",
+        "resumen": "Sánchez aprueba ayudas de hasta 7,600 euros para los nacionalizados por la Ley de Nietos &nbsp;&nbsp; CiberCuba",
+        "enlace": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPMUQ1WEQ2WS1UT3dJYU5Fb05IOHVJVlpNTG1aaDV4YTJuY0hJNXpsZHZBYjhqZEs0NjAyT21URkdRMk1xeDRxOW9RbjRtSk16b3FRWE53RWw4U1Y4aG8zV0JoUzZ6azZCblZJcTZTaEROallmbVpoellkQkRWZTVLVVFKeXZ5TEh1LVhfSU90U1Q5dWtMNGVBUk42YkNLS0Z6VFg4b0k0cUNEUUhlWFM2UDFhUFhGX096MjZFanp3YmFkbEcw0gHEAUFVX3lxTE8xRDVYRDZZLVRPd0lhTkVvTkg4dUlWWk1MbVpoNXhhMm5jSEk1emxkdkFiOGpkSzQ2MDJPbVRGR1EyTXF4NHE5b1FuNG1KTXpvcVFYTndFbDhTVjhobzNXQmhTNnprNkJuVklxNlNoRE5qWWZtWmh6WWRCRFZlNUtVUUp5dnlMSHUtWF9JT3RTVDl1a0w0ZUFSTjZiQ0tLRnpUWDhvSTRxQ0RRSGVYUzZQMWFQWEZfT3oyNkVqendiYWRsRzA?oc=5",
+        "fecha": "2026-12-04T22:22:32"
+      }
+    ]
+  },
+  {
+    "estado": "NUEVO",
+    "puntuacion": -0.5,
+    "etiquetas": [
+      "GENERICO: migrantes, sin foco en personas negras",
+      "ESTEREOTIPO"
+    ],
+    "avisos": [
+      "POLITICA"
+    ],
+    "entradas": [
+      {
+        "fuente": "Google Noticias: bulo africanos",
+        "verificador": false,
+        "titulo": "Vídeo no muestra “caza” de migrantes con ayuda de votantes de Vox - Newtral",
+        "resumen": "Vídeo no muestra “caza” de migrantes con ayuda de votantes de Vox &nbsp;&nbsp; Newtral",
+        "enlace": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE8tNkR0WTBzaTdoaFV1cC1heFJZWm1HcTRVXzZ1d3pPdWdIYkd1NS1IMW5OaV84MDhCSkhfeUxhSFlORi05cmJhZmZYRklPOFZTeUJvNnBjUjFza2pMSGs5OG1rZEx1LTQ?oc=5",
+        "fecha": "2026-12-04T14:27:19"
+      }
+    ]
+  }
+]
