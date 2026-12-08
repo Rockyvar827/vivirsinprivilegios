@@ -1,0 +1,22 @@
+[
+  {
+    "estado": "NUEVO",
+    "puntuacion": 0.5,
+    "etiquetas": [
+      "LATINOAMERICANOS (incluye afrolatinos)"
+    ],
+    "avisos": [
+      "POLITICA"
+    ],
+    "entradas": [
+      {
+        "fuente": "Google Noticias: ley de nietos",
+        "verificador": false,
+        "titulo": "Vox plantea derogar la Ley de Memoria Democrática y revisar las nacionalidades concedidas al amparo de la... - CiberCuba",
+        "resumen": "Vox plantea derogar la Ley de Memoria Democrática y revisar las nacionalidades concedidas al amparo de la... &nbsp;&nbsp; CiberCuba",
+        "enlace": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNdUpNMUxIS0tqQU1sUTkyVkpBWlRzUjRzcGdrZEw3cTVWT0lSY1J3bzR1Vk1SQlpUblY1bXQ2aGpjMG9mT19EZUM5MGxjXzhubkNWaTlqODhmY1VYVXF0c243RU9JZzFROGtIaks5WDY2dnhSWldKRWNOWFRoYVpwZmxzMHVfZXJnQXJHUXMwMk5FTE9hdmlEcWstNTBxbFhJY2JGUEhCSEE4dU9FVHJOdEJTVkt4alc4ejNkZUx30gG-AUFVX3lxTE11Sk0xTEhLS2pBTWxROTJWSkFaVHNSNHNwZ2tkTDdxNVZPSVJjUndvNHVWTVJCWlRuVjVtdDZoamMwb2ZPX0RlQzkwbGNfOG5uQ1ZpOWo4OGZjVVhVcXRzbjdFT0lnMVE4a0hqSzlYNjZ2eFJaV0pFY05YVGhhWnBmbHMwdV9lcmdBckdRczAyTkVMT2F2aURxay01MHFsWEljYkZQSEJIQTh1T0VUck50QlNWS3hqVzh6M2RlTHc?oc=5",
+        "fecha": "2026-12-07T21:56:18"
+      }
+    ]
+  }
+]
