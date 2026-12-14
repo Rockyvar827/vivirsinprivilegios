@@ -1,0 +1,38 @@
+[
+  {
+    "estado": "NUEVO",
+    "puntuacion": 9.5,
+    "etiquetas": [
+      "FOCO: PERSONAS NEGRAS"
+    ],
+    "avisos": [],
+    "entradas": [
+      {
+        "fuente": "EFE Verifica",
+        "verificador": true,
+        "titulo": "Trump no ha ordenado deportar a los padres de los adolescentes implicados en el asesinato del chef chino en Nueva York",
+        "resumen": "¿Qué verificamos? El presidente de Estados Unidos, Donald Trump, ordenó la deportación de los padres de los adolescentes involucrados en la muerte del chef chino Jie Cai Liang en Nueva York y les dio 48 horas para salir hacia Jamaica, Haití o Nigeria. Conclusión: Falso. La entrada Trump no ha ordenado deportar a los padres de los adolescentes implicados en el asesinato del chef chino en Nueva York se publicó primero en EFE Verifica .",
+        "enlace": "https://verifica.efe.com/falso-trump-deportar-padres-adolescentes-asesinato-jie-cai-liang/",
+        "fecha": "2026-12-14T17:58:00"
+      }
+    ]
+  },
+  {
+    "estado": "NUEVO",
+    "puntuacion": 2.5,
+    "etiquetas": [
+      "LATINOAMERICANOS (incluye afrolatinos)"
+    ],
+    "avisos": [],
+    "entradas": [
+      {
+        "fuente": "Google Noticias: ley de nietos",
+        "verificador": false,
+        "titulo": "El Supremo precisa los requisitos a los sefardíes para acceder a la nacionalidad española tras la polémica por la \"ley de nietos\" - La Razón",
+        "resumen": "El Supremo precisa los requisitos a los sefardíes para acceder a la nacionalidad española tras la polémica por la \"ley de nietos\" &nbsp;&nbsp; La Razón",
+        "enlace": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxNVDlXZW9NMEFzcHVvNjlMYlMxSDFfWi1kVkxQWXlhVWk1Y0x0bFpORGc1SDBBc3d3d0NuUkY2U0NfWFBEamxtVWRFNUlpR0pGZEhmSXltTWhWanNSdk1ackgwYjZWZ25wcmJWWDNGNnF3cUVKdW1telVTTHlja25tNE9HWDBDbDJpdzhjQldDQUwwSktkbU5tWDBVVEdNU1FJMTJfYk0tUmJpOGdvWGpCUnRxZ3NpaHF3bnlqLVQ5emFkbWc5Q25TdzRQeFUwOFFjSXlKX2ktZWVtNzJZWWJScHBEc09vU3drOEHSAf4BQVVfeXFMTUtsT3ZLWjRBZ2xrWnVOTldZR1FsdEd4SXdXT2wyd2ZuNm5FU3FaRW5ZUWJZc1RBYU9XV09aMlh6LW1zSGVZZFZkeFpSVm1YalFia0pxTE5yNVhTVWQyQ1FrSWw1OGZ1VHlhRUhoc2dFVWlsM1prZUhaX0hZVG1ENXVwek5VTTYyUzdPZ250QkhVbXozRUFsZUlPNkZwRDliSWJBemZyVkJMNC1ERm1Yc1hidmI3ZG9iMDREckNPb3hISkpocjNWQTdlLWRYZVB2SmVRdHRhVGppd2lSQkl0RUxDWWtRRjBYeHFsa3dueVJqbjN3a1hoMTNLWFYyZ2c?oc=5",
+        "fecha": "2026-12-14T12:35:03"
+      }
+    ]
+  }
+]
