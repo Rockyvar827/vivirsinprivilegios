@@ -1,0 +1,150 @@
+[
+  {
+    "estado": "NUEVO",
+    "puntuacion": 9.5,
+    "etiquetas": [
+      "FOCO: PERSONAS NEGRAS"
+    ],
+    "avisos": [],
+    "entradas": [
+      {
+        "fuente": "Newtral",
+        "verificador": true,
+        "titulo": "Vuelve a circular un vídeo que supuestamente muestra a niñas cristianas siendo vendidas como esclavas: es falso",
+        "resumen": "Las imágenes corresponden a un rito de iniciación masculino celebrado en Senegal en 2022.",
+        "enlace": "https://www.newtral.es/bulo-ninas-cristianas-esclavas/20261215/",
+        "fecha": "2026-12-15T14:36:42"
+      }
+    ]
+  },
+  {
+    "estado": "NUEVO",
+    "puntuacion": 4.0,
+    "etiquetas": [
+      "LATINOAMERICANOS (incluye afrolatinos)"
+    ],
+    "avisos": [],
+    "entradas": [
+      {
+        "fuente": "Google Noticias: ley de nietos",
+        "verificador": false,
+        "titulo": "¿Se pueden anular las nacionalidades si se deroga la instrucción de ‘la ley de nietos’? - EL PAÍS",
+        "resumen": "¿Se pueden anular las nacionalidades si se deroga la instrucción de ‘la ley de nietos’? &nbsp;&nbsp; EL PAÍS",
+        "enlace": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOVzFwMFlVRlJkRlo0TnNXT2V6aXk0cDlXb28wRlNNTFFvb1JmWEc0dFQxdEI2anM0ZXRfUUtFSGc2cVg3bDBYa3M3UlNBVlRGMmJDSmswVElreXZrVkNZbGZpdm03SUJoUURLbS1YRjJEbkJFa040dEJRRGJpWng2aWktZkhVbFRRSkJhRUhDUUtNazBDTFkxRVoxNk5SdF9WYmZlakxBdk1nbUhGZmlQMlRQZzJnWGx6YVlEalh5NEpMX2_SAdcBQVVfeXFMT01pLXozVHg2SDhxcHRiQ0lSRGdKejkxWWxrOWxscFhQSkFfbHJ1dXFnQ3Q0NWROUlZ5UlpzcDRscmlrblJSbTNzbHl6NGJKMjNKdkFITDhvNHNVTEVuZlV0ZzFmNEFaOEt2QUhSMk5LMno4MmZaZERwMmZGQzE1eVJyZGplRENISXlkTlJ0a2dvNHNxLUxVc2dKWkJ1WTB5R2wzYmVlOUR0Y3B0cGpXOFZQMm1xaXZEOWdNZG1ucTg0M19lM1dYZ2hjSldEeHZXbzlSZVVTQjA?oc=5",
+        "fecha": "2026-12-15T04:30:01"
+      },
+      {
+        "fuente": "Google Noticias: ley de nietos",
+        "verificador": false,
+        "titulo": "Ciudadanía española por Ley de Nietos: qué pasará con los trámites si el nuevo gobierno la deroga - La Voz del Interior",
+        "resumen": "Ciudadanía española por Ley de Nietos: qué pasará con los trámites si el nuevo gobierno la deroga &nbsp;&nbsp; La Voz del Interior",
+        "enlace": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQU3JCeXd5Smd4cDgxSzExT1RyMXRlaFVjSHA4eGV1R2Yzd2NGLVdhTzdLb2JpQkhLV0RWbUFqejN3VEVkMFlEUzlGbHdQTHowdmNjZkVXMFhpYUVnSG9CdUF6d0ZSWUZXLWc2UmtieHVLUWJaMTVsQkZ5Y1VTLVp0RXZQNkVxOTBxSy1XLW9xNE9fYlI2WVpQbDVkMDgtbndCZVU5MnF4UWNoLW05RGE2NGVOMV9RSGdxbHhWVFZwaw?oc=5",
+        "fecha": "2026-12-15T18:54:44"
+      },
+      {
+        "fuente": "Google Noticias: ley de nietos",
+        "verificador": false,
+        "titulo": "Ciudadanía española: qué pasará con los trámites si derogan la Ley de Nietos - La Brújula 24",
+        "resumen": "Ciudadanía española: qué pasará con los trámites si derogan la Ley de Nietos &nbsp;&nbsp; La Brújula 24",
+        "enlace": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxOOUV5enl4NXhjWTI1LTlIWWhCcHhMYXhXZXBXTGFXOTE5MTMtazF0WjdXbWttcEs3akdRT0tKT3I0NkhveDRPTHctSlhRdVpiOGpEdkE3dURUd0Uyd3UzREJ5NkNfdmI1Q2taOEtYU2pyMEFBRGI2WW9TbzR4b1BOa1RQMl9KVUV4WVprUnFtaTVEdEJwZzdMMFZWVE5MTjlTd3VQalQyR3hqclRkc092dFN5cUhzTDZqRmRzcGlWbVExVFRobnl6MA?oc=5",
+        "fecha": "2026-12-16T00:12:15"
+      },
+      {
+        "fuente": "Google Noticias: ley de nietos",
+        "verificador": false,
+        "titulo": "Ciudadanía española: qué cambia según el estado del trámite y la Ley de Nietos - Infoqom",
+        "resumen": "Ciudadanía española: qué cambia según el estado del trámite y la Ley de Nietos &nbsp;&nbsp; Infoqom",
+        "enlace": "https://news.google.com/rss/articles/CBMiowFBVV95cUxONlc0QzQtMmpHTGt0ZEhtMUVfWlp1R2RLQzlXdU8weENVWUE3TGpWRi1IbHZnUUJjRWdtSU5CbDVBX0JtSW45STdod3JGQTNRaXFtVV9wTlBlUGphYXBPWk9JT3NheEU2VHRsNFdKWmk3V0REOEtKMm43NmloNGtPaDYwUi15aDlmbDdtbHVaSjNhYm1nYXlSNXVIZWFIOWk0Y3p3?oc=5",
+        "fecha": "2026-12-15T21:47:25"
+      }
+    ]
+  },
+  {
+    "estado": "NUEVO",
+    "puntuacion": 3.0,
+    "etiquetas": [
+      "LATINOAMERICANOS (incluye afrolatinos)"
+    ],
+    "avisos": [],
+    "entradas": [
+      {
+        "fuente": "Google Noticias: ley de nietos",
+        "verificador": false,
+        "titulo": "Ciudadanía española: qué pasará con los trámites en curso si derogan la Ley de Nietos - Infobae",
+        "resumen": "Ciudadanía española: qué pasará con los trámites en curso si derogan la Ley de Nietos &nbsp;&nbsp; Infobae",
+        "enlace": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNUUFnQjVHcHRfdUJsYno1RjBfRURHZEJvaXlEZ21vYmNsU0RXV0VOYWVJcEpNWDA3dkRGX093VkdTMDBLSVBqYVE0RjZLOXhIN2MxWTNRbnFpRXJOaDdMTW5XNUZEcmdIWko1b1VxS1JtTGhTRklDNFo3cEhWVUp0bHNHVHFoTWNRQkhsTDFrZU5NTVhvSzRQbk9HSUZMdTd4NHd0aTJJUUpFRW1FckJucTJKbk0xNUdUT3VLanlhZExRS2FRU1ZmRdIB4wFBVV95cUxQNFpUZk9wc09GazhhS2tBbkhod0t1bVdSQW9YS3d5Z3JzeGE4ZGFEamE3Ml9WcjgwM2p3UkRXWkdKcEs0WjZnWWJVNlIxRG95S25xaVlTSGdSaUtuWVYzNk53dVFSRmlpeE5BaUZSYzBVTGtxSU9wZ2Y0WHlTSy1KREd1Zmt4VTlkX1FvU2owY3VMVWZWOC1MY1hkSWxQeWM5NGtQS1AySDl5SFpEaEU2Q3dqQ2d0NHp1ekljd3BLNzJrMWRiVUYzLWZyNnMzb0VkNEtLclpxUmxRaEVsYV9BYkphdw?oc=5",
+        "fecha": "2026-12-15T13:39:00"
+      },
+      {
+        "fuente": "Google Noticias: ley de nietos",
+        "verificador": false,
+        "titulo": "Ley de nietos y ciudadanía española ante posible derogación - Cuestión Entrerriana",
+        "resumen": "Ley de nietos y ciudadanía española ante posible derogación &nbsp;&nbsp; Cuestión Entrerriana",
+        "enlace": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxPN0QzMGtyLUlSaF85VVhwS3pDVjQzcjFKc0NVR0tmSTJsT0VEM2RMWHNlYVpKalFBWGQwcFdQdEw1SUNWV1RpbTlLTzVMYk9OZ0pHQ0hkcHMtS1JBNVh4Rmp1YVdlWTI5UDBvaDdmZWM2LTVkaDhFb3M4LTVyUkVCVnprTUhqRm0tWldPUnFlMGMtVXdOUzFyM2VYUVA4V3BocmtGNkQyQ1ppcEJVZ3ZfSHg0cjdMU3JIV01JS2M4T3E5ZXM3anBZWnp2OFRXYnMtX1I0?oc=5",
+        "fecha": "2026-12-15T19:27:57"
+      }
+    ]
+  },
+  {
+    "estado": "NUEVO",
+    "puntuacion": 2.5,
+    "etiquetas": [
+      "LATINOAMERICANOS (incluye afrolatinos)"
+    ],
+    "avisos": [],
+    "entradas": [
+      {
+        "fuente": "Google Noticias: ley de nietos",
+        "verificador": false,
+        "titulo": "La derogación de la Ley de Memoria Democrática abre la puerta a la revisión de miles de nacionalidades españolas - Artículo 14",
+        "resumen": "La derogación de la Ley de Memoria Democrática abre la puerta a la revisión de miles de nacionalidades españolas &nbsp;&nbsp; Artículo 14",
+        "enlace": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxQTEx1NVZJclVRRDVra2dSODZhdXRidzZrMkd4aEYzZ0drQ2hBSkpDOUFLTkxrTE0yOXpyX0g2eVJBT1dFcHhqcVU2ZDExbVJ1N3NZZ2J2b21oZkxtc2xrbi13RDdCN1VMMnJEZ0UtTU03dFhkWXVlRHA0RTNhSGdHcDRnNzcyOXowT2luaXlKSlNrMmplbGthRWRkQlpIMy0yYkxkUFE3bi1LcHpsS3VxSTZwTXZzMHJTeDFDcW42TXZQUzV5SlhXRG9FRnM3RjYtOUFHMlBkWnFnbm1xRV9SdlZpUVZOLTI5OF9VOURSalQ1ZDg?oc=5",
+        "fecha": "2026-12-15T10:07:00"
+      }
+    ]
+  },
+  {
+    "estado": "YA VISTO + NOVEDADES",
+    "puntuacion": 2.0,
+    "etiquetas": [
+      "LATINOAMERICANOS (incluye afrolatinos)"
+    ],
+    "avisos": [
+      "POLITICA"
+    ],
+    "entradas": [
+      {
+        "fuente": "Google Noticias: ley de nietos",
+        "verificador": false,
+        "titulo": "Qué ocurrirá con la nacionalidad española si PP y Vox eliminan la ley de nietos - MUNDIARIO",
+        "resumen": "Qué ocurrirá con la nacionalidad española si PP y Vox eliminan la ley de nietos &nbsp;&nbsp; MUNDIARIO",
+        "enlace": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOaXdISTZhUFlhdmt5NGc0OGg0aVhKQURHR2xZYS1nQ3Y2UkVoNVMyQlVaN3pVR016MTFMb0drM1dwdUQyR1F0dXYxWktHcVFPMmNEblVsRC1kbWQxSmdOSXBwNHdfclYzcXlvaE5oYWhoWjdsRHM2c1VwOGdvdmZuRDVZZmNKelNVTzZCSFZCTUV2M2FfOFh2R0tVUF9mVDNUeGluZ1BxbFlIOE0tY2JleFdhZjNWUlFnSVNZdXFSY9IBxAFBVV95cUxNR3pSRWZzMTNxeWlKeHJhVWgzMUxRNHJKSmhTTk1SNEliM29LZkJWM3FRS2tmM2VZQU92bGdncy14T2laVlpPajlPMHFTV1ktQzB6ZlFOaVdNLW45Sm9wM3lJQmZDRHRZN0hrcXVFb0ZYWS14ZTU0bVV3a1F3NDVQOHVnT0RJWk5ENllRTlRmRlNHemZpWFp4SVdyNVRQbHNBcUZDcEdRZjN0WUVGWXRZRERJRWJmUDMwOFNaSmNyaGtfY1Bq?oc=5",
+        "fecha": "2026-12-15T09:47:23"
+      },
+      {
+        "fuente": "Google Noticias: ley de nietos",
+        "verificador": false,
+        "titulo": "Cubanos siguen recibiendo inscripciones de nacionalidad española por la Ley de Nietos en medio de incertidumbre sobre su continuidad - Cubanoticias 360",
+        "resumen": "Cubanos siguen recibiendo inscripciones de nacionalidad española por la Ley de Nietos en medio de incertidumbre sobre su continuidad &nbsp;&nbsp; Cubanoticias 360",
+        "enlace": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPSzZieW9VLVZVVmhqZFM1MmhaMVFhTmo3cUlyVVJLcC1MUlBJajcxOTllYnA1VE5kN0RHX3V5SGlCOWVkOU1ubHludGlDdFZHS2RFUERzVnFkNGhOZmJmTU42QmFqZUNXUmlMS0Q3d0pVTllfLUVQZS1SZ3RmaUxVaVNMNDlSeDhBWXNnRUJwTEZXNjNwSW94RFhnNE9fV19EaW13WjlrUW1sRzBPOWZWWm4wbnJ5M2ZMNFE?oc=5",
+        "fecha": "2026-12-15T20:46:56"
+      },
+      {
+        "fuente": "Google Noticias: ley de nietos",
+        "verificador": false,
+        "titulo": "El Supremo precisa los requisitos a los sefardíes para acceder a la nacionalidad española tras la polémica por la \"ley de nietos\" - La Razón",
+        "resumen": "El Supremo precisa los requisitos a los sefardíes para acceder a la nacionalidad española tras la polémica por la \"ley de nietos\" &nbsp;&nbsp; La Razón",
+        "enlace": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxNVDlXZW9NMEFzcHVvNjlMYlMxSDFfWi1kVkxQWXlhVWk1Y0x0bFpORGc1SDBBc3d3d0NuUkY2U0NfWFBEamxtVWRFNUlpR0pGZEhmSXltTWhWanNSdk1ackgwYjZWZ25wcmJWWDNGNnF3cUVKdW1telVTTHlja25tNE9HWDBDbDJpdzhjQldDQUwwSktkbU5tWDBVVEdNU1FJMTJfYk0tUmJpOGdvWGpCUnRxZ3NpaHF3bnlqLVQ5emFkbWc5Q25TdzRQeFUwOFFjSXlKX2ktZWVtNzJZWWJScHBEc09vU3drOEHSAf4BQVVfeXFMTUtsT3ZLWjRBZ2xrWnVOTldZR1FsdEd4SXdXT2wyd2ZuNm5FU3FaRW5ZUWJZc1RBYU9XV09aMlh6LW1zSGVZZFZkeFpSVm1YalFia0pxTE5yNVhTVWQyQ1FrSWw1OGZ1VHlhRUhoc2dFVWlsM1prZUhaX0hZVG1ENXVwek5VTTYyUzdPZ250QkhVbXozRUFsZUlPNkZwRDliSWJBemZyVkJMNC1ERm1Yc1hidmI3ZG9iMDREckNPb3hISkpocjNWQTdlLWRYZVB2SmVRdHRhVGppd2lSQkl0RUxDWWtRRjBYeHFsa3dueVJqbjN3a1hoMTNLWFYyZ2c?oc=5",
+        "fecha": "2026-12-14T12:35:03"
+      },
+      {
+        "fuente": "Google Noticias: ley de nietos",
+        "verificador": false,
+        "titulo": "Posible derogación de la ley de nietos abre incertidumbre para miles de uruguayos nacionalizados españoles - La Mañana",
+        "resumen": "Posible derogación de la ley de nietos abre incertidumbre para miles de uruguayos nacionalizados españoles &nbsp;&nbsp; La Mañana",
+        "enlace": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxPRU94TnZDM1Y4a0lDNHVHU3E0X2NMWDNqQ3E2V1AyNGhUOUpPWEUzbGdKXzY3bW1sNlRwN1hkdHRvV0dOLUhxMlVZTldWS3lodk5fb21tcXZjanJTRTFyVVBrekIybTNINGt3SmJlVWhGV0M4SzZFN1pWVmZNckJybFlqRHVzU3NrTTZxYlQ3TG8xdG4ySGR5QTRNeWFSVk00SDVjNUprVGFwSjhhc2xvSTZsbWVxU1g4ZXNDdFZnYUx5amdiZGpKMVNFZ2NnMXZNWXd6ZHFBSW42c253RVV5MVpMQQ?oc=5",
+        "fecha": "2026-12-15T13:36:43"
+      }
+    ]
+  }
+]
