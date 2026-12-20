@@ -1,0 +1,20 @@
+[
+  {
+    "estado": "NUEVO",
+    "puntuacion": 9.5,
+    "etiquetas": [
+      "FOCO: PERSONAS NEGRAS"
+    ],
+    "avisos": [],
+    "entradas": [
+      {
+        "fuente": "Newtral",
+        "verificador": true,
+        "titulo": "El vídeo que muestra al príncipe Harry empujando a Meghan Markle es falso",
+        "resumen": "El vídeo presenta indicios de haber sido generado con IA y no hay constancia de que sucediera este incidente.",
+        "enlace": "https://www.newtral.es/harry-no-empuja-meghan-markle-ia/20261220/",
+        "fecha": "2026-12-20T11:30:51"
+      }
+    ]
+  }
+]
