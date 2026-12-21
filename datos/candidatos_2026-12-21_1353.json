@@ -1,0 +1,133 @@
+[
+  {
+    "estado": "NUEVO",
+    "puntuacion": 12.0,
+    "etiquetas": [
+      "FOCO: PERSONAS NEGRAS"
+    ],
+    "avisos": [],
+    "entradas": [
+      {
+        "fuente": "Maldita.es",
+        "verificador": true,
+        "titulo": "No, este vídeo no muestra un mercado de niñas cristianas organizado por “traficantes de esclavos musulmanes”: son hombres en un rito de paso a la edad adulta en Senegal",
+        "resumen": "",
+        "enlace": "https://maldita.es/malditobulo/20261221/mercado-musulman-mujeres-virgenes/",
+        "fecha": "2026-12-21T10:57:00"
+      },
+      {
+        "fuente": "Maldito Bulo",
+        "verificador": true,
+        "titulo": "No, este vídeo no muestra un mercado de niñas cristianas organizado por “traficantes de esclavos musulmanes”: son hombres en un rito de paso a la edad adulta en Senegal",
+        "resumen": "",
+        "enlace": "https://maldita.es/malditobulo/20261221/mercado-musulman-mujeres-virgenes/",
+        "fecha": "2026-12-21T10:57:00"
+      }
+    ]
+  },
+  {
+    "estado": "YA VISTO + NOVEDADES",
+    "puntuacion": 4.5,
+    "etiquetas": [
+      "LATINOAMERICANOS (incluye afrolatinos)"
+    ],
+    "avisos": [
+      "ELECTORAL"
+    ],
+    "entradas": [
+      {
+        "fuente": "Google Noticias: ley de nietos",
+        "verificador": false,
+        "titulo": "‘Ley de nietos’: alertan de que se pudo conceder la nacionalidad a mexicanos muertos - The Objective",
+        "resumen": "‘Ley de nietos’: alertan de que se pudo conceder la nacionalidad a mexicanos muertos &nbsp;&nbsp; The Objective",
+        "enlace": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPUDI4SHJycHhNTUFsRWhrdXNiaXBiQWNycVN6WUtrSXhrcWJNaHNycHo3WmNKRkhXa3hENHlaTHJvREFJY0RDTWVkNUg2VmlpNUwzM3UwT2p5R2NVUHk3c29YdWpVSXVyOG13MUY2WEFWYXVzU0lGU3pxSGMzWjlkNVdhWjByc3JDZ3g3Nm5JLVh1d9IBlwFBVV95cUxPUTJMZmNidW9nNlp6OWFrbzEtSDVRdDVSbUpBRlpsWEs1TjRRNS1jR2JDcjg5WTZGdDZ6dFVLdDhjdERXREd1Rko1ajB1Sk9TSThnaUgzU19GN0dfRDZyXzB3TGxNWnZRWV9Ec2dwYzdNSU96ejFzNk14RmZfWE4tczRGZ3AtX3JNVkZ2blBMRmcyWGl4UEo4?oc=5",
+        "fecha": "2026-12-21T04:25:00"
+      },
+      {
+        "fuente": "Google Noticias: ley de nietos",
+        "verificador": false,
+        "titulo": "El consulado de México, investigado por la Ley de Nietos, recibió 117.226 solicitudes de nacionalidad antes de las elecciones del 29-N - 20 Minutos",
+        "resumen": "El consulado de México, investigado por la Ley de Nietos, recibió 117.226 solicitudes de nacionalidad antes de las elecciones del 29-N &nbsp;&nbsp; 20 Minutos",
+        "enlace": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxNNTFSbnVHUm9nbXBSZ3lTUXREdlJjUzU0RE42ZnNtb1JSN3M3ajluZGZYZ2xRd0xYTnl6M2ZxZEsyeGZ3OU5tM2Vxb2NKVXltYnIyU1BFanNuV3plRG9GZmxOdXZLUjRBY0lWXzdDMFh6QXhpT21BSUxlWjgzY1ZQcmRwQzZubldYWHU2ckVGSkp2eDdheVZWc3JEUGl2WXVscFM0QTdYeXhKLWxMNl9waVo5akRQS3MydlQxRUhmb3EzaS1WUGdxZmE5Tm0ybU5pc1JzcFBzaENEUGc?oc=5",
+        "fecha": "2026-12-19T06:43:54"
+      },
+      {
+        "fuente": "Google Noticias: ley de nietos",
+        "verificador": false,
+        "titulo": "Investigan irregularidades en la 'ley de nietos' en México - Euronews.com",
+        "resumen": "Investigan irregularidades en la 'ley de nietos' en México &nbsp;&nbsp; Euronews.com",
+        "enlace": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQZnFXZkNtZG1YYUJOUTBJZXY1anE0YWlPb0txMTBKdEhmZVVobkxiSS1NeWJRRnpEclIzY1ZsTDc4T1hsNlRaY2ZxN05LclgwbzlGRUQ5WUhXTzJQTi1ZTEZiamE5TXZKZ0JWQ25DLWo3cHZtV3hLYU5NbnNnanp5UXNaOVU0eG9rZXZmdi1reGoxRFZ6c2VMeDJKTVpfN3RsaXhPS25HNV9HSjhVczlMZ05xNTAtc0hwVVZwbGlUMA?oc=5",
+        "fecha": "2026-12-18T14:32:49"
+      },
+      {
+        "fuente": "Google Noticias: ley de nietos",
+        "verificador": false,
+        "titulo": "Ley de nietos: el juez Pedraz investiga el consulado de España en México - Estrella Digital",
+        "resumen": "Ley de nietos: el juez Pedraz investiga el consulado de España en México &nbsp;&nbsp; Estrella Digital",
+        "enlace": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxNZllWM2w5WE5nZlltUnZ6NFdPN0lxWUVNbzloNWRLUy1taXcwdlhNWmZOaFdHWERac1VvR0dLM090YjBzT0dtZFN1U0RZNDVyTUh2TTdKSlFaSXVrMGNnX002TmVwQW9DdEJWVWRxVnFPcG9IR0lQNlpUbEpCZlM5SVloRW5wMVNHQmpEdV9tb0xaZ1ZSVDc0Y1lHWldLb0UzZWZ2SHlfVVRpMnlrWEplZlpDYXZHSXNZQjdfb0pXV3NNYVVBd3FVNllHTlB2bWxRT2hEZlZnZDjSAd4BQVVfeXFMTnc3TDl1VnA4TWdJVVFRN0o0UGtHMU1vY2NMYVRpVzNKWkl1ekZKbTBsYzdVU3Z6aGFJaWpzZV8xUXEyeXMxalRVRUE1QUJSVUEyb2NpSDY4Y04zeUdaSFowX2RxT3U0bEt2OFh0ZVVJNUV5Nl94OC1CRTE5emFWRmlHdHlqM0lZRFVZWk8tZEdKX3FsYlVoZnMwbG4xeTB0QnJnZFZTeDMyRGhCaDNCX3l3ai1nd2RrN2ZNWlN2aGN4MG5TVXNGVW9IUnVMRmNxaGl0Z01UWmMySllHX0JB?oc=5",
+        "fecha": "2026-12-18T15:30:00"
+      },
+      {
+        "fuente": "Google Noticias: ley de nietos",
+        "verificador": false,
+        "titulo": "La \"ley de nietos\" genera 60.000 nuevos españoles en México - La Razón",
+        "resumen": "La \"ley de nietos\" genera 60.000 nuevos españoles en México &nbsp;&nbsp; La Razón",
+        "enlace": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNWnROTWNyTlhFY0FqejlIQjhOVHh2UU9GRDJBM3lDZXpwN2kxTmRvVmMxendrX3B2ekNhS09OcHNJSWV0Y1QxTGlTUC1LSHE0UU1jand0bmN2alYyN2tfU2UtT1lPZEoyNERFSjhmeUVheVFFZDZ4TERtMXJUaWhHNUkzUDlJWnNnc0YzWTVSOW45QXFuRnN1aVAxUGFsaWpRWlpYYjUzelJZVzlxVXBqZGRJLUQ4d9IBygFBVV95cUxOVkViZkhCbHhfWHdValVUS1F3X3FIN2xhOGRWeVUxQU5LTU1EMENPYUZkRVFxT1p3MEpYT2g0SlJ2VktFVHJmNkYzeWpDNGRRY0NtOFk5RUtEMzRzNW9vMXgtLWhCWi1SeW1Tc3k3LXQ0TmdsaS1zU2FqaUY2MDdmcUJfYnF1ZXJCWWtvQWU4cHpQMnJuLWJYUUJ3ZGlPaXhnek5Qb1ZzQVE1TlM4VTdqZ2RLLWdGQWt4Q3NFUGNYWVQzOWdVbXpqUE1B?oc=5",
+        "fecha": "2026-12-19T09:30:14"
+      },
+      {
+        "fuente": "Google Noticias: ley de nietos",
+        "verificador": false,
+        "titulo": "El juez Pedraz investiga presuntas irregularidades en la aplicación de la ley de nietos en México - La Voz de Galicia",
+        "resumen": "El juez Pedraz investiga presuntas irregularidades en la aplicación de la ley de nietos en México &nbsp;&nbsp; La Voz de Galicia",
+        "enlace": "https://news.google.com/rss/articles/CBMigAJBVV95cUxQQVRnRFA4TURwWVBNWGJYenBKc0ttcXZnbmlQMklWempZVjZMd09Kal9tR0MwQmh1QVJTVDEyN2p1dDE2TDZRY3NCYWJOMEhWeWhYWlhiWXdQM2luVkRaVDVzY2Z1LXJBRFZoZnZGMU9RbG5rZWRFNU8wTFlxU0RTcGk0TVh6SFpRUHV4aWJzRGdQWFByRGE4V2NDd3N0NU8tSno5N3BrRWsyV0pRNkFpc3QybnV0MkpkWWg5b05zcHJQMHhnX3RXU1NYUlVpeXJNNHNDZk96bGtiemprMWVxUEtleGt3R1otOVkxallCNWFvbDdVTlhSQUViOEdDWnB00gGcAkFVX3lxTE41cm1xa09mRWJQdVZ6U2NSckhWZ0dtekdVX0Z3UHFiczZ2WEdpaWZoY21WMFFmUWtDYWdIXzVFZEJ5NVhMUjRDQ0Jkc2ZvWVdMWHdwQzNYNmdqV3NiZ3dwUXdocTFRNXEwa09yYWswLUVVRFBVaElscHRZM0tLNTgwVDZKaTQyZk81cmZkdmFQdl9ZTUtjU0x3VjFpeG5VS1RiMEhuR2Voczd3c1pyOGp1eGk0Mmt5X2tYUzNyX0o5a2RiRVBUVjYxdUJoRW9aVEpibUFXQ2hhNTR6Z082Q2ttYmhGbUdHejRwMzNtS0FzNkppaXNDUTJmUEZtSVNrNzhZbVdURVpScjVWZXFhZF9KZ2tra3pLMEI3YS0x?oc=5",
+        "fecha": "2026-12-18T15:00:56"
+      },
+      {
+        "fuente": "Google Noticias: ley de nietos",
+        "verificador": false,
+        "titulo": "España investiga presuntas irregularidades en la Ley de Nietos: ¿qué implica para los solicitantes cubanos? - CiberCuba",
+        "resumen": "España investiga presuntas irregularidades en la Ley de Nietos: ¿qué implica para los solicitantes cubanos? &nbsp;&nbsp; CiberCuba",
+        "enlace": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPYWRyOS1RaktleHA3eXhXOFptQTdDM2s2UERvb0twOG9QYmdxdV8zdWdVU3dWSTZwN2dzWjc5Q3RHbXI0VDFSWGNpdk1wdWp2NmpuenJFcEFFUWF2Y1Mxc1NPNXFheTh4WGszVVZ2STd5V2NfY3gwWko3QWVsSWlVcHE3ZU9sN05HdkJCUjFNd0piSmJKT1ExTTlUelBNdEFUUDRGVHMwekY3cHVSVnlpd1ZoU1RCR01qZDlkclFnd9IBvwFBVV95cUxPYWRyOS1RaktleHA3eXhXOFptQTdDM2s2UERvb0twOG9QYmdxdV8zdWdVU3dWSTZwN2dzWjc5Q3RHbXI0VDFSWGNpdk1wdWp2NmpuenJFcEFFUWF2Y1Mxc1NPNXFheTh4WGszVVZ2STd5V2NfY3gwWko3QWVsSWlVcHE3ZU9sN05HdkJCUjFNd0piSmJKT1ExTTlUelBNdEFUUDRGVHMwekY3cHVSVnlpd1ZoU1RCR01qZDlkclFndw?oc=5",
+        "fecha": "2026-12-20T08:58:38"
+      },
+      {
+        "fuente": "Google Noticias: ley de nietos",
+        "verificador": false,
+        "titulo": "La Audiencia Nacional investiga posibles irregularidades en la concesión de nacionalidades por la Ley de Nietos en México - Telemadrid",
+        "resumen": "La Audiencia Nacional investiga posibles irregularidades en la concesión de nacionalidades por la Ley de Nietos en México &nbsp;&nbsp; Telemadrid",
+        "enlace": "https://news.google.com/rss/articles/CBMizgFBVV95cUxNY3dKZE16VXBSelZ2Y2FEdktXc1lMeTB6aklCREZLSFROcHNPNlZMQTR3WWJZeTl3TUlTdFJ0NzM1a2ZHOXY3Y3I3VVA2aHpuS1MxSldmcWgxUi1pV0JjS0FVV3hPT3NrdndkTDdnVkJIbXkyVmhTaEhLY1ZTc09iby1vUFFrenJwYVBUU0lxVDRzaUVxWmdBdTlDSW9fd0UtMTU2UG11X19nVTRVZzR2N0FIUEVNNlJkbHpXZnZXSFdiRV85V3BscUt2Ty05Z9IB0wFBVV95cUxOOUNqa2VYV0tJdnpzaUhYeDRqZFlzeHZESUg2Z0lKZ1kwRVBEUEZSQTdScHdTRG14NDlxSHNGeDZMdlRzMUVvR2R0OWd6Tng2cEJvY2hzUTRhWTNQVmVUVm96RlJleWdpZUtCS3ZmVDhJZFAyZ3Z5X25EbVA2SnBNWVN4VjMxa2hneHdMQUwxWVUxbTJuU3JIdTRCZlpSN1hVQVJ6a0dUbHVicDZiTU1fSjJ3SlBoaDU1Xy1WNlFoUU9xUnpyQzNVaXhEYUI5TUdBdVkw?oc=5",
+        "fecha": "2026-12-18T16:10:00"
+      },
+      {
+        "fuente": "Google Noticias: ley de nietos",
+        "verificador": false,
+        "titulo": "España investiga presuntas irregularidades en su Consulado en México con la \"ley de nietos\" - El Economista",
+        "resumen": "España investiga presuntas irregularidades en su Consulado en México con la \"ley de nietos\" &nbsp;&nbsp; El Economista",
+        "enlace": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxNX3lpcjVyUXVncDZSMFVRV3hsUnZuMG4wRE5tdWdaZHBVY2JhWU5lcmFVT2V1QjdLYUtfSHlPSFNtYTRWRTlBSExtSkUtN0VKSlFrRDNRa19aX0ZOUWdNNTRVNHBrbTVndnVyMEZiSWhyZTBTSUZPdHZwQXJoeW9SeVlUajNsUFRocnhrdlYxUElfTkdNc0ZtNWlzTmRhSmtJQVhIMEx1N3M5a2Y4WGRnNE9jdnBVMzhJTDJDNU9SNnRCNmduRjR6SWZ0bThMbDNZRDN6SVFB0gHbAUFVX3lxTE9oOEY1cjdQajJ5TE9zd1IzYUZITUlDdmdIcDlkYVZMU0xuT0c5aDNadERLRkF2d3pwX0ZiV0NnYUx2a3QzTzI0VEtrcXRXX0ZiZnVsM0ttb0Zpb1M2dGhxQkJGR0hWV3ZtNER3RFdxQnlOX0VHbnpudjFKeHpTcl91cGxkNy1GTWhOVHdYb3BXaEswelpadHJZMnZlTnZTeXJQNk1HSTlRMjg4QWRQc3JHMGVXNzdVeGVaWEJneWhrS1lnX1RUeUFsWjlqaUpIcThrU0Y5dFMySEZxbw?oc=5",
+        "fecha": "2026-12-18T15:19:49"
+      }
+    ]
+  },
+  {
+    "estado": "NUEVO",
+    "puntuacion": 5.5,
+    "etiquetas": [
+      "GENERICO: migrantes, sin foco en personas negras",
+      "ESTEREOTIPO"
+    ],
+    "avisos": [
+      "ELECTORAL"
+    ],
+    "entradas": [
+      {
+        "fuente": "Maldita.es",
+        "verificador": true,
+        "titulo": "La regularización extraordinaria, la situación migratoria en Ceuta o las elecciones del 29-N: los principales contextos de la desinformación sobre personas migrantes en 2026",
+        "resumen": "&amp; ¿Crees que te ha llegado un bulo? Verifica en nuestro chatbot de WhatsApp +34 644 229 319 La regularización extraordinaria: ni concede automáticamente la nacionalidad ni da acceso a ayudas exclusivas para personas migrantes Tras la aprobación, el 14 de abril de 2026, del decreto para la regularización extraordinaria de personas migrantes , comenzaron a circular contenidos desinformadores sobre el acceso a la nacionalidad española , los supuestos derechos a los que acceden las personas que ",
+        "enlace": "https://maldita.es/desinfo/20261221/desinformacion-personas-migrantes-2026/",
+        "fecha": "2026-12-21T10:39:58"
+      }
+    ]
+  }
+]
