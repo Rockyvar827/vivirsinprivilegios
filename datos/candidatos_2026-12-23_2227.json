@@ -1,0 +1,20 @@
+[
+  {
+    "estado": "NUEVO",
+    "puntuacion": 9.5,
+    "etiquetas": [
+      "FOCO: PERSONAS NEGRAS"
+    ],
+    "avisos": [],
+    "entradas": [
+      {
+        "fuente": "EFE Verifica",
+        "verificador": true,
+        "titulo": "La persona víctima de abuso policial de este vídeo no fue acusada de abusar de una menor en Japón",
+        "resumen": "¿Qué verificamos? Un vídeo muestra a varios policías japoneses maltratando a un somalí que había abusado de una menor para dar ejemplo. Conclusión. Es falso La entrada La persona víctima de abuso policial de este vídeo no fue acusada de abusar de una menor en Japón se publicó primero en EFE Verifica .",
+        "enlace": "https://verifica.efe.com/somali-castigado-policias-japon-abusar-menor-falso/",
+        "fecha": "2026-12-23T17:50:17"
+      }
+    ]
+  }
+]
