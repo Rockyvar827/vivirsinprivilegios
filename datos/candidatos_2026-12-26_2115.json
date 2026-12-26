@@ -1,0 +1,22 @@
+[
+  {
+    "estado": "NUEVO",
+    "puntuacion": 0.5,
+    "etiquetas": [
+      "LATINOAMERICANOS (incluye afrolatinos)"
+    ],
+    "avisos": [
+      "POLITICA"
+    ],
+    "entradas": [
+      {
+        "fuente": "Google Noticias: ley de nietos",
+        "verificador": false,
+        "titulo": "La Ley de Nietos deja al próximo Gobierno una larga factura administrativa - ESdiario",
+        "resumen": "La Ley de Nietos deja al próximo Gobierno una larga factura administrativa &nbsp;&nbsp; ESdiario",
+        "enlace": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNWEw5M0I2V3VPejA5LTJfcGdiTGludFRlSEJXYTFfNF9Yc3VnOEllVnROUTFPTGxiSGpFVU16NVZXVUxQcmhBbnB1bk55cVcyWmhVdFRpOGFaVkExY1Z0SVAwTFR5Y3B5TGhVZ3pWLWJHUVJwRHFxZXpuaTVtVHFsWjNxTGJ2QVNQZFRLOU5aOUEyMUxNLXh6cGNVdTZVcGxMRUlPSmotSEZTRTdLM1RRQmY0MV_SAboBQVVfeXFMTVhyM3lLSEpfNEcwaXRZM3g5bHJFX0lPZnB6cWF4LUcyUUVPYW9RY3FVR3JmUmhJX0xmOVUwUEhDdHZqUFlGVU9yVzZuaHpocDdzdDVKaHJ2aVdPRkRhb3Rra1RxV216SXZqWktLaVpONnhJRVV3aW1tM3A4S3BYOVdIUTdKWVpqbS1BdjVPR21RbzJBWnFYMXZpNnhUM3lPb0loY2VpUUxmRFRsOTAxUUxWMk5HRFByTV9R?oc=5",
+        "fecha": "2026-12-26T17:00:00"
+      }
+    ]
+  }
+]
